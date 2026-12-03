@@ -5,21 +5,21 @@
 class Conny < Formula
   desc "A tiny ConnectRPC gateway"
   homepage "https://github.com/connysh/conny"
-  version "0.9.0"
+  version "0.9.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/connysh/conny/releases/download/v0.9.0/conny_0.9.0_darwin_amd64.tar.gz"
-      sha256 "bf0b3ca263926ba3d177ad248a02c278408f19d7ca8381f9301ab9a9fc3af647"
+      url "https://github.com/connysh/conny/releases/download/v0.9.1/conny_0.9.1_darwin_amd64.tar.gz"
+      sha256 "79536e779c820244be462b7629101b72f6b4291553900b77cd6859f66174e1fa"
 
       define_method(:install) do
         bin.install "conny"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/connysh/conny/releases/download/v0.9.0/conny_0.9.0_darwin_arm64.tar.gz"
-      sha256 "903ef7e52355347b87aad954d3a3ab81f09540df012486d355f7b388b4527afd"
+      url "https://github.com/connysh/conny/releases/download/v0.9.1/conny_0.9.1_darwin_arm64.tar.gz"
+      sha256 "64b177396ab014a0a7fe57e3311573e6b055635a0d824501b507a764382e3b1a"
 
       define_method(:install) do
         bin.install "conny"
@@ -29,15 +29,15 @@ class Conny < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/connysh/conny/releases/download/v0.9.0/conny_0.9.0_linux_amd64.tar.gz"
-      sha256 "84ae29439ad8a6de1b8f2fe84aeb379e0326164e3f1446b63289353a9c3fb0da"
+      url "https://github.com/connysh/conny/releases/download/v0.9.1/conny_0.9.1_linux_amd64.tar.gz"
+      sha256 "0d77a96fab4fd54682bbb602bbf4fe526a76f4c77ec07612c20f290363dc23bc"
       define_method(:install) do
         bin.install "conny"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/connysh/conny/releases/download/v0.9.0/conny_0.9.0_linux_arm64.tar.gz"
-      sha256 "e599fdb92c942a87b470c2d7833ff442e964d5e85a5a7e8ac724c1f72b4b5399"
+      url "https://github.com/connysh/conny/releases/download/v0.9.1/conny_0.9.1_linux_arm64.tar.gz"
+      sha256 "069ed0409d1a32bad279d4a386620895ec241bd19c8ec9a6dcc27dac5bb556f8"
       define_method(:install) do
         bin.install "conny"
       end
